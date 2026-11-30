@@ -1,18 +1,18 @@
-# Visual direction
+# Storefront direction
 
-The portfolio is an expressive digital sketchbook: curious, optimistic, and made to feel like an independent creative practice rather than a corporate résumé.
+Ali Goods is a friendly, fictional everyday-goods shop for a static storefront demo. The page leads with a sample sale, then moves directly into a filterable product edit and a small client-side bag.
 
 ## Visual system
 
-- **Palette:** periwinkle paper (`#efedff`), deep ink (`#17234a`), electric blue (`#3448b8`), acid citron (`#e3fa52`), and vermilion (`#ff755c`).
-- **Typography:** Trebuchet MS / system sans with confident, tightly tracked display headlines; italic bold display phrases add a hand-made edge.
-- **Composition:** large statements, deliberate asymmetry, generous breathing room, and geometric, CSS-drawn illustrations instead of stock imagery.
-- **Interaction:** restrained link movement, clear keyboard focus, a compact mobile navigation, and reduced-motion support.
+- **Palette:** soft lilac (`#f5f2ff`), ink (`#1b2548`), cobalt (`#2d45b7`), citrus (`#f1fb64`), and coral (`#f16f55`).
+- **Typography:** Trebuchet MS / system sans, with oversized tight-tracked display headlines and concise product labels.
+- **Product art:** original inline vector illustrations; no external image, font, or store-service dependencies.
+- **Interaction:** accessible category filters, a native dialog for the demo bag, visible keyboard focus, and reduced-motion support.
 
 ## Responsive behavior
 
-The main canvas becomes a single-column reading flow below 760px. Navigation collapses into an accessible menu, project concepts stack, and illustration sizes stay fluid. A second breakpoint tightens spacing for small phones.
+Product cards move from four columns to two at tablet widths. At phone widths the navigation becomes a compact menu, category filters wrap, and product details stay readable without horizontal scrolling.
 
-## Content note
+## Demo disclosure
 
-The three portfolio entries are explicitly presented as personal concept explorations, not client projects. Replace their titles and descriptions with real work when available.
+All products, artwork, and USD prices are sample content. The bag only updates in the current page; there is no inventory, order handling, or payment processing.

@@ -1,178 +1,200 @@
 <!doctype html>
 <html lang="en">
   <!--
-  THESIS: A curious maker's portfolio is a sketchbook in motion, not a row of client logos.
-  OWN-WORLD: Periwinkle, acid citron, vermilion, and ink; oversized type and cut-paper shapes.
-  STORY: Meet Abha, wander through three clearly labeled personal concepts, and reach out.
-  FIRST VIEWPORT: Statement and sun-over-hills illustration share the stage; exploration link follows the intro.
-  FORM: An expressive digital sketchbook, built as an editorial portfolio with geometric, CSS-drawn artwork.
+  THESIS: An everyday goods shop should make browsing feel cheerful and clear, not high-pressure.
+  OWN-WORLD: Cobalt blue, warm lilac, citrus, and coral; bold type and playful product illustrations.
+  STORY: Browse a small sample edit, filter by category, add demo items to a bag, and see an honest sale subtotal.
+  FIRST VIEWPORT: Sale-led message and illustrated tote sit together above a single shop action.
+  FORM: A friendly, editorial storefront with product-first cards and a lightweight client-only cart.
   -->
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#efedff">
-    <meta name="description" content="Abha's personal portfolio: thoughtful ideas, curious concepts, and a little about how I work.">
-    <title>Abha — Ideas made tangible</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='28' fill='%23e3fa52'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%2317234a' font-family='Arial,sans-serif'%3Ea.%3C/text%3E%3C/svg%3E">
+    <meta name="theme-color" content="#f5f2ff">
+    <meta name="description" content="A bright little edit of everyday things. Browse Ali Goods' sample sale storefront demo.">
+    <title>Ali Goods — Everyday, made better</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23f1fb64'/%3E%3Ctext x='50' y='68' font-size='54' font-weight='700' text-anchor='middle' fill='%232d45b7' font-family='Arial,sans-serif'%3Ea.%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="demo-banner">
+      <span class="demo-dot" aria-hidden="true"></span>
+      Storefront demo · Sample products and prices · No real stock or checkout
+    </div>
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Abha, home">abha<span>.</span></a>
+      <a class="wordmark" href="#top" aria-label="Ali Goods, home">ali<span>goods</span><i>.</i></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="menu-toggle-label">Menu</span>
-        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+        <span>Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#approach">Approach</a>
-        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+        <a href="#shop">Shop</a>
+        <a href="#about">Our little idea</a>
+        <button class="bag-button" type="button" aria-controls="cart-dialog" aria-haspopup="dialog">
+          Bag <span class="bag-count" id="bag-count" aria-live="polite">0</span>
+        </button>
       </nav>
     </header>
 
     <main id="main">
       <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="hero-kicker"><span class="status-dot"></span> A curious mind, making things</p>
-          <h1 id="hero-title">Ideas are just<br>the <span class="highlight">beginning.</span></h1>
-          <p class="hero-intro">I’m Abha. I like turning thoughtful questions into clear, useful, and quietly delightful digital experiences.</p>
-          <a class="text-link" href="#work">Explore what I’m exploring <span aria-hidden="true">↓</span></a>
+          <p class="hero-kicker"><span class="hero-star" aria-hidden="true">✳</span> The everyday edit</p>
+          <h1 id="hero-title">Good finds.<br><span>Better days.</span></h1>
+          <p class="hero-intro">Useful little things, chosen to bring a bit more color and comfort to the everyday.</p>
+          <p class="sale-note"><span>THE SAMPLE SALE</span> Save up to 25% on this demo edit.</p>
+          <a class="primary-link" href="#shop">Shop the edit <span aria-hidden="true">↓</span></a>
+          <p class="price-note">Illustrative prices in USD · Demo only</p>
         </div>
-        <div class="hero-art" aria-label="Abstract illustration of a sun rising over layered hills" role="img">
-          <div class="art-sun"></div>
-          <div class="art-orbit orbit-one"></div>
-          <div class="art-orbit orbit-two"></div>
-          <div class="art-hill hill-back"></div>
-          <div class="art-hill hill-front"></div>
-          <span class="art-note note-top">GOOD THINGS<br>TAKE SHAPE</span>
-          <span class="art-note note-bottom">CURIOUS BY NATURE <span aria-hidden="true">✳</span></span>
-          <span class="art-sparkle sparkle-one" aria-hidden="true">✳</span>
-          <span class="art-sparkle sparkle-two" aria-hidden="true">✦</span>
+        <div class="hero-art" role="img" aria-label="Illustration of a sunny yellow tote bag against a blue sky">
+          <svg class="hero-sun" viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="52" fill="#f1fb64"/><path d="M80 4v20M80 136v20M4 80h20M136 80h20M26 26l15 15M119 119l15 15M134 26l-15 15M41 119l-15 15" stroke="#f1fb64" stroke-width="5" stroke-linecap="round"/></svg>
+          <div class="hero-orbit"></div>
+          <svg class="hero-tote" viewBox="0 0 360 330" aria-hidden="true">
+            <path d="M103 112V86c0-42 29-70 77-70s77 28 77 70v26" fill="none" stroke="#273d9d" stroke-width="15" stroke-linecap="round"/>
+            <path d="M64 106h232l-18 205H82z" fill="#f1fb64"/>
+            <path d="M64 106h232l-4 44H68z" fill="#f9ae56"/>
+            <path d="M114 188c12-23 27-34 46-34M178 154c20 0 36 11 48 34" fill="none" stroke="#273d9d" stroke-width="7" stroke-linecap="round"/>
+            <path d="M150 225h60" stroke="#273d9d" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="180" cy="207" r="7" fill="#f16f55"/>
+          </svg>
+          <span class="hero-sticker">A LITTLE<br>HAPPY GOES<br>A LONG WAY</span>
+          <span class="hero-art-caption">GOOD THINGS, FOR EVERYDAY THINGS <b>✳</b></span>
         </div>
-        <div class="hero-meta" aria-label="A little more about Abha">
-          <span>Independent thinker</span>
-          <span class="meta-divider" aria-hidden="true"></span>
-          <span>Always learning</span>
-          <span class="meta-location"><span aria-hidden="true">✳</span> Somewhere on Earth</span>
-        </div>
-      </section>
-
-      <section class="about section-wrap section-pad" id="about" aria-labelledby="about-title">
-        <div class="section-heading">
-          <h2 id="about-title">A soft spot for<br><span class="display-italic">the in-between.</span></h2>
-        </div>
-        <div class="about-copy">
-          <p class="about-lead">The best ideas live between what’s possible and what’s needed.</p>
-          <p>I’m drawn to the messy middle: asking better questions, finding the simple thread, and shaping it into something people can actually use. I believe good work can be both considered and playful.</p>
-          <p>Right now, I’m exploring the intersection of creativity, technology, and everyday life. This is a little corner of the internet for that journey.</p>
-          <a class="text-link" href="#contact">A note, a thought, a hello <span aria-hidden="true">↗</span></a>
+        <div class="hero-footnote">
+          <span>Thoughtful everyday objects</span><span class="footnote-star" aria-hidden="true">✳</span>
+          <span>Made for the demo, not a warehouse</span>
         </div>
       </section>
 
-      <section class="work section-pad" id="work" aria-labelledby="work-title">
+      <section class="shop-section" id="shop" aria-labelledby="shop-title">
         <div class="section-wrap">
-          <div class="work-heading">
+          <div class="shop-heading">
             <div>
-              <h2 id="work-title">A few <span class="display-italic">explorations.</span></h2>
+              <p class="section-kicker">A small sample collection</p>
+              <h2 id="shop-title">The feel-good <em>edit.</em></h2>
             </div>
-            <p class="work-caption">Small ideas, given room to grow.<br><span>Personal concept projects</span></p>
+            <p class="shop-description">A few everyday favorites, reimagined as sample listings for this storefront demo.</p>
           </div>
-          <div class="project-grid">
-            <article class="project-card project-large">
-              <a class="project-link" href="#contact" aria-label="Ask about Fieldnotes, a concept for noticing more">
-                <div class="project-art project-fieldnotes" aria-hidden="true">
-                  <div class="field-sun"></div><div class="field-horizon"></div>
-                  <span class="field-title">field<br>notes<span>.</span></span>
-                  <span class="field-stamp">TAKE A<br>LOOK AROUND</span>
-                  <span class="field-line"></span>
-                  <span class="field-label">A practice in noticing</span>
-                </div>
-                <div class="project-info">
-                  <div><h3>Fieldnotes</h3><p>A gentler way to collect the little things you might otherwise miss.</p></div>
-                  <span class="project-arrow" aria-hidden="true">↗</span>
-                </div>
-                <div class="project-tags"><span>Digital concept</span><span>Wellbeing</span></div>
-              </a>
+          <div class="shop-toolbar">
+            <div class="category-filters" role="group" aria-label="Filter products by category">
+              <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Everything <span>04</span></button>
+              <button class="filter-button" type="button" data-filter="clothing" aria-pressed="false">Clothing</button>
+              <button class="filter-button" type="button" data-filter="accessories" aria-pressed="false">Accessories</button>
+              <button class="filter-button" type="button" data-filter="home" aria-pressed="false">Home</button>
+            </div>
+            <p class="results-count" id="results-count" aria-live="polite">4 sample items</p>
+          </div>
+          <div class="product-grid" id="product-grid">
+            <article class="product-card" data-category="clothing" data-product-id="linen-shirt" data-price="48">
+              <div class="product-image image-linen">
+                <span class="sale-badge">SAMPLE SALE <span>−25%</span></span>
+                <svg viewBox="0 0 320 280" role="img" aria-label="Illustration of a coral linen shirt">
+                  <path d="m105 53 34-19h42l34 19 52 28-28 54-30-14 3 111H108l3-111-30 14-28-54z" fill="#fa886b"/>
+                  <path d="m139 34 21 24 21-24M160 58v162" fill="none" stroke="#813c49" stroke-width="4" stroke-linejoin="round"/>
+                  <path d="m108 121-27 14M212 121l27 14" stroke="#813c49" stroke-width="3"/>
+                  <circle cx="166" cy="87" r="2.7" fill="#813c49"/><circle cx="166" cy="108" r="2.7" fill="#813c49"/><circle cx="166" cy="129" r="2.7" fill="#813c49"/>
+                  <path d="M117 153h25v25h-25z" fill="none" stroke="#813c49" stroke-width="2"/>
+                </svg>
+                <span class="image-index">01 / 04</span>
+              </div>
+              <div class="product-details">
+                <div class="product-title-row"><div><p class="product-category">Clothing · Sample</p><h3 class="product-title">The Sunday Linen Shirt</h3></div><span class="product-color" aria-label="Coral color"></span></div>
+                <p class="product-description">An easy, airy layer for slow mornings and sunny walks.</p>
+                <div class="product-buy-row"><p class="product-price"><span class="sale-price">$48</span> <s>$64</s></p><button class="add-button" type="button" aria-label="Add The Sunday Linen Shirt to demo bag">Add to bag <span aria-hidden="true">+</span></button></div>
+              </div>
             </article>
-            <article class="project-card">
-              <a class="project-link" href="#contact" aria-label="Ask about Common Ground, a neighborhood concept">
-                <div class="project-art project-common" aria-hidden="true">
-                  <div class="common-window window-one"></div><div class="common-window window-two"></div>
-                  <div class="common-window window-three"></div><div class="common-window window-four"></div>
-                  <div class="common-plant"><i></i><i></i><i></i></div>
-                  <span class="common-copy">closer<br>to home<span>.</span></span>
-                  <span class="common-pill">COMMON GROUND CLUB</span>
-                </div>
-                <div class="project-info">
-                  <div><h3>Common Ground</h3><p>More ways to feel at home in the place you live.</p></div>
-                  <span class="project-arrow" aria-hidden="true">↗</span>
-                </div>
-                <div class="project-tags"><span>Community concept</span><span>Discovery</span></div>
-              </a>
+
+            <article class="product-card" data-category="accessories" data-product-id="everyday-tote" data-price="24">
+              <div class="product-image image-tote">
+                <span class="sale-badge">SAMPLE SALE <span>−25%</span></span>
+                <svg viewBox="0 0 320 280" role="img" aria-label="Illustration of a cobalt blue canvas tote">
+                  <path d="M111 100V74c0-30 18-51 49-51s49 21 49 51v26" fill="none" stroke="#f8f2e5" stroke-width="12" stroke-linecap="round"/>
+                  <path d="M72 92h176l-12 153H84z" fill="#2d45b7"/>
+                  <path d="M115 153c13-18 27-27 45-27M160 126c19 0 34 9 46 27" fill="none" stroke="#f1fb64" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M132 190h56" stroke="#f1fb64" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="160" cy="177" r="6" fill="#f1fb64"/>
+                </svg>
+                <span class="image-index">02 / 04</span>
+              </div>
+              <div class="product-details">
+                <div class="product-title-row"><div><p class="product-category">Accessories · Sample</p><h3 class="product-title">The Take-Anywhere Tote</h3></div><span class="product-color color-blue" aria-label="Cobalt blue color"></span></div>
+                <p class="product-description">Room for your book, your market finds, and then some.</p>
+                <div class="product-buy-row"><p class="product-price"><span class="sale-price">$24</span> <s>$32</s></p><button class="add-button" type="button" aria-label="Add The Take-Anywhere Tote to demo bag">Add to bag <span aria-hidden="true">+</span></button></div>
+              </div>
             </article>
-            <article class="project-card">
-              <a class="project-link" href="#contact" aria-label="Ask about Slow Sunday, a mindful routine concept">
-                <div class="project-art project-sunday" aria-hidden="true">
-                  <div class="sunday-sun"></div><div class="sunday-shadow"></div>
-                  <span class="sunday-number">No. 01</span>
-                  <span class="sunday-title">slow<br>sunday</span>
-                  <span class="sunday-caption">A SMALL RITUAL FOR A BIGGER BREATH</span>
-                  <span class="sunday-leaf">✳</span>
-                </div>
-                <div class="project-info">
-                  <div><h3>Slow Sunday</h3><p>A tiny ritual to make a little more room for yourself.</p></div>
-                  <span class="project-arrow" aria-hidden="true">↗</span>
-                </div>
-                <div class="project-tags"><span>Editorial concept</span><span>Mindful living</span></div>
-              </a>
+
+            <article class="product-card" data-category="clothing" data-product-id="soft-knit" data-price="66">
+              <div class="product-image image-knit">
+                <span class="sale-badge">SAMPLE SALE <span>−25%</span></span>
+                <svg viewBox="0 0 320 280" role="img" aria-label="Illustration of a lilac knit cardigan">
+                  <path d="m107 49 34-17h38l34 17 47 30-28 52-28-16 5 107H111l5-107-28 16-28-52z" fill="#b9a5dc"/>
+                  <path d="m141 32 19 27 19-27M160 59v163" fill="none" stroke="#534375" stroke-width="4" stroke-linejoin="round"/>
+                  <path d="M93 92 69 117M227 92l24 25M112 221h96" stroke="#534375" stroke-width="3"/>
+                  <circle cx="166" cy="91" r="3" fill="#534375"/><circle cx="166" cy="113" r="3" fill="#534375"/><circle cx="166" cy="135" r="3" fill="#534375"/>
+                  <path d="M118 91h28M174 91h28M118 105h28M174 105h28M118 119h28M174 119h28" stroke="#d7c8ee" stroke-width="2"/>
+                </svg>
+                <span class="image-index">03 / 04</span>
+              </div>
+              <div class="product-details">
+                <div class="product-title-row"><div><p class="product-category">Clothing · Sample</p><h3 class="product-title">The Cloud-Soft Cardigan</h3></div><span class="product-color color-lilac" aria-label="Lilac color"></span></div>
+                <p class="product-description">A cozy knit for chilly corners and long conversations.</p>
+                <div class="product-buy-row"><p class="product-price"><span class="sale-price">$66</span> <s>$88</s></p><button class="add-button" type="button" aria-label="Add The Cloud-Soft Cardigan to demo bag">Add to bag <span aria-hidden="true">+</span></button></div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="home" data-product-id="little-cup-set" data-price="29">
+              <div class="product-image image-cups">
+                <span class="sale-badge">SAMPLE SALE <span>−24%</span></span>
+                <svg viewBox="0 0 320 280" role="img" aria-label="Illustration of two sunshine yellow ceramic cups">
+                  <ellipse cx="145" cy="220" rx="91" ry="15" fill="#dbbfa0"/>
+                  <path d="M72 111h92v75c0 26-18 42-46 42s-46-16-46-42z" fill="#f1fb64"/>
+                  <path d="M164 128h18c22 0 22 37 0 37h-18" fill="none" stroke="#dc9855" stroke-width="9"/>
+                  <path d="M79 122h78M205 86h64v65c0 23-13 36-32 36s-32-13-32-36z" fill="#f39b67"/>
+                  <path d="M269 103h12c19 0 19 30 0 30h-12" fill="none" stroke="#cf6758" stroke-width="8"/>
+                  <path d="M219 97h36" stroke="#ffd0a4" stroke-width="4"/>
+                  <circle cx="117" cy="152" r="7" fill="#f39b67"/><path d="M102 176h32" stroke="#f39b67" stroke-width="4" stroke-linecap="round"/>
+                </svg>
+                <span class="image-index">04 / 04</span>
+              </div>
+              <div class="product-details">
+                <div class="product-title-row"><div><p class="product-category">Home · Sample</p><h3 class="product-title">The Little Cup Pair</h3></div><span class="product-color color-yellow" aria-label="Sunshine yellow and peach colors"></span></div>
+                <p class="product-description">Two cheerful ceramic cups for your favorite daily pour.</p>
+                <div class="product-buy-row"><p class="product-price"><span class="sale-price">$29</span> <s>$38</s></p><button class="add-button" type="button" aria-label="Add The Little Cup Pair to demo bag">Add to bag <span aria-hidden="true">+</span></button></div>
+              </div>
             </article>
           </div>
-          <p class="concept-note"><span aria-hidden="true">✳</span> These are personal concept explorations, made for the joy of imagining what could be.</p>
+          <p class="demo-footnote"><span aria-hidden="true">✳</span> Every listing, image, and price is sample content. Your demo bag is saved only in this page; no order or payment is made.</p>
         </div>
       </section>
 
-      <section class="approach section-wrap section-pad" id="approach" aria-labelledby="approach-title">
-        <div class="approach-intro">
-          <h2 id="approach-title">Good work<br>starts with <span class="display-italic">good questions.</span></h2>
-          <p>No magic formula. Just a few things I try to bring to every idea.</p>
-        </div>
-        <div class="principles">
-          <article class="principle">
-            <span class="principle-number">01</span>
-            <div><h3>Stay curious</h3><p>Listen closely, look twice, and keep asking what’s underneath the obvious answer.</p></div>
-            <span class="principle-mark" aria-hidden="true">✳</span>
-          </article>
-          <article class="principle">
-            <span class="principle-number">02</span>
-            <div><h3>Make it make sense</h3><p>Find the simplest, clearest way to make an idea useful to the people it’s for.</p></div>
-            <span class="principle-mark" aria-hidden="true">↗</span>
-          </article>
-          <article class="principle">
-            <span class="principle-number">03</span>
-            <div><h3>Leave room for joy</h3><p>Care about the details. Let the unexpected in. Make things that feel human.</p></div>
-            <span class="principle-mark" aria-hidden="true">♡</span>
-          </article>
-        </div>
-      </section>
-
-      <section class="contact" id="contact" aria-labelledby="contact-title">
-        <div class="section-wrap contact-inner">
-          <h2 id="contact-title">Have a good<br><span class="display-italic">question?</span></h2>
-          <p>Got an idea on your mind, or just want to say hello? I’d love to hear what you’re thinking.</p>
-          <a class="contact-button" href="https://github.com/hassanbhai506070-prog/Ali" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
-          <span class="contact-sparkle" aria-hidden="true">✳</span>
-          <span class="contact-orbit" aria-hidden="true"></span>
+      <section class="about-section" id="about">
+        <div class="section-wrap about-inner">
+          <div class="about-mark" aria-hidden="true">a<span>.</span></div>
+          <div><p class="section-kicker">The short version</p><h2>Everyday things<br>deserve <em>a little joy.</em></h2></div>
+          <p class="about-copy">Ali Goods is a made-up little shop for this storefront demo. We like useful objects, good color, and the feeling of finding just the right thing. The products and sale prices here are placeholders, not available items.</p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer section-wrap">
-      <a class="wordmark footer-mark" href="#top" aria-label="Abha, back to top">abha<span>.</span></a>
-      <p>Made with curiosity <span aria-hidden="true">✳</span> <span id="year">2026</span></p>
+      <a class="wordmark footer-mark" href="#top" aria-label="Ali Goods, back to top">ali<span>goods</span><i>.</i></a>
+      <p>Just a demo shop <span aria-hidden="true">✳</span> <span id="year">2026</span></p>
       <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
+
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+      <div class="cart-header">
+        <div><p class="section-kicker">Your sample bag</p><h2 id="cart-title">The good stuff.</h2></div>
+        <button class="cart-close" type="button" aria-label="Close demo bag">×</button>
+      </div>
+      <div class="cart-lines" id="cart-lines"></div>
+      <div class="cart-summary">
+        <div><span>Sample subtotal</span><strong id="cart-subtotal">$0</strong></div>
+        <p>Demo pricing only. No shipping, stock reservation, or payment is available.</p>
+        <button class="checkout-button" type="button" disabled>Checkout unavailable in this demo</button>
+      </div>
+    </dialog>
+    <p class="cart-status" id="cart-status" role="status" aria-live="polite"></p>
   </body>
 </html>
