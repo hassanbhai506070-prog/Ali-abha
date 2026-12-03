@@ -1,17 +1,18 @@
-# ALI ABHA — Men's Fashion Store
+# ROYALZI — Men's Clothing & Shoes
 
-A complete responsive men's clothing and shoes storefront for **ALI ABHA**, built for the Pakistani market in English with PKR prices.
+A complete responsive men's fashion storefront for **ROYALZI**, with English copy and PKR pricing.
 
-## Features
+## Included
 
-- Men’s clothing and footwear catalog
-- Shirts, T-shirts, trousers, sneakers, runners and formal shoes
-- Search and category filtering
+- Custom RZ circular logo and ROYALZI wordmark
+- No visible human model photography in the page hero
+- Men's clothing and footwear catalog
+- Search and category filters
 - Quick-add shopping bag
-- Quantity-free cart with subtotal calculation
-- Mobile navigation and responsive product grid
-- Nationwide Pakistan delivery, secure checkout and returns messaging
-- Checkout placeholder ready for a real payment provider
+- Cart subtotal and checkout placeholder
+- Product-only and store imagery
+- Mobile navigation and responsive layouts
+- Pakistan delivery, returns and checkout messaging
 
 ## Preview
 
@@ -19,8 +20,8 @@ Open `index.html` directly in a browser, or enable GitHub Pages:
 
 1. Open repository **Settings**
 2. Select **Pages**
-3. Set source to **Deploy from a branch**
+3. Choose **Deploy from a branch**
 4. Select `main` and `/ (root)`
 5. Save
 
-The store is currently front-end only. Product inventory and checkout require a backend/payment integration.
+This is a front-end demo. Live inventory and payments require a backend and payment provider.
