@@ -1,17 +1,26 @@
-# Ali Abha
+# ALI ABHA — Men's Fashion Store
 
-A premium, responsive landing page concept for **Ali Abha**, a highland hospitality brand inspired by the landscapes and welcoming spirit of Abha, Saudi Arabia.
+A complete responsive men's clothing and shoes storefront for **ALI ABHA**, built for the Pakistani market in English with PKR prices.
 
-## Preview locally
+## Features
 
-Open `index.html` in a browser. The page uses Google Fonts and image assets hosted by Unsplash, so an internet connection is needed for those assets.
+- Men’s clothing and footwear catalog
+- Shirts, T-shirts, trousers, sneakers, runners and formal shoes
+- Search and category filtering
+- Quick-add shopping bag
+- Quantity-free cart with subtotal calculation
+- Mobile navigation and responsive product grid
+- Nationwide Pakistan delivery, secure checkout and returns messaging
+- Checkout placeholder ready for a real payment provider
 
-## Included
+## Preview
 
-- Editorial luxury visual direction with responsive layouts
-- Mobile navigation and smooth section links
-- Stay highlights, destination experiences, and journal cards
-- Date and guest selector with basic date validation
-- Inquiry form demo UI (availability is not connected to a booking backend)
+Open `index.html` directly in a browser, or enable GitHub Pages:
 
-Replace the concept copy, contact details, and imagery with approved brand assets before launch. Connect the inquiry form to a booking service or backend to receive reservations.
+1. Open repository **Settings**
+2. Select **Pages**
+3. Set source to **Deploy from a branch**
+4. Select `main` and `/ (root)`
+5. Save
+
+The store is currently front-end only. Product inventory and checkout require a backend/payment integration.
