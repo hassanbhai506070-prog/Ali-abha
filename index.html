@@ -79,7 +79,7 @@
       const id=brandIndex*styles.length+styleIndex+1;
       const categoryParts=['luxury',style[1],style[2]].filter(Boolean).join(',');
       const basePrice=style[1]==='watches'?11990:style[1]==='shoes'?8490:4490;
-      const darazRetailMarkup=3000;
+      const darazRetailMarkup=500;
       const price=basePrice+(brandIndex*900)+(styleIndex%4*500)+darazRetailMarkup;
       const tags=['New','Best seller','Popular','Premium'];
       return {id,name:`${brand} ${style[0]}${styleIndex%3===0?' — Edition '+(brandIndex+1):''}`,category:categoryParts,price,tag:tags[(brandIndex+styleIndex)%tags.length],image:productImages[styleIndex]};
