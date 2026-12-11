@@ -38,7 +38,6 @@
   <div class="overlay" id="overlay"></div>
   <aside class="cart" id="cart"><div class="cart-head"><h2>Your Bag</h2><button class="cart-close" id="cart-close" aria-label="Close bag">×</button></div><div class="cart-items" id="cart-items"><p style="color:#777;font-size:.78rem">Your bag is empty.</p></div><div class="cart-total"><span>Subtotal</span><span id="subtotal">PKR 0</span></div><button class="btn checkout" id="checkout">Proceed to checkout</button></aside>
   <script>
-    const brandStyles=['Royalzi Signature','Gucci-Inspired','Louis Vuitton-Style','Balmain-Inspired','Prada-Style','Armani-Style','Fama-Style','Couture House','Versace-Inspired','Dior-Style','Burberry-Inspired','Hermes-Style','Rolex-Inspired','Cartier-Style','Omega-Inspired'];
     const styles=[
       ['Oxford Cotton Shirt','shirts','clothing'],
       ['Classic Linen Shirt','shirts','clothing'],
@@ -75,15 +74,14 @@
       'https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=800&q=85',
       'https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=800&q=85'
     ];
-    const products=brandStyles.flatMap((brand,brandIndex)=>styles.map((style,styleIndex)=>{
-      const id=brandIndex*styles.length+styleIndex+1;
+    const products=styles.map((style,styleIndex)=>{
       const categoryParts=['luxury',style[1],style[2]].filter(Boolean).join(',');
       const basePrice=style[1]==='watches'?11990:style[1]==='shoes'?8490:4490;
       const darazRetailMarkup=500;
-      const price=basePrice+(brandIndex*900)+(styleIndex%4*500)+darazRetailMarkup;
+      const price=basePrice+(styleIndex%4*500)+darazRetailMarkup;
       const tags=['New','Best seller','Popular','Premium'];
-      return {id,name:`${brand} ${style[0]}${styleIndex%3===0?' — Edition '+(brandIndex+1):''}`,category:categoryParts,price,tag:tags[(brandIndex+styleIndex)%tags.length],image:productImages[styleIndex]};
-    }));
+      return {id:styleIndex+1,name:style[0],category:categoryParts,price,tag:tags[styleIndex%tags.length],image:productImages[styleIndex]};
+    });
     let bag=[];const grid=document.querySelector('#products');const cart=document.querySelector('#cart'),overlay=document.querySelector('#overlay');
     const money=v=>'PKR '+v.toLocaleString('en-PK');
     function render(items){grid.innerHTML=items.map(p=>`<article class="product"><div class="product-image"><span class="tag">${p.tag}</span><button class="wishlist" aria-label="Add ${p.name} to wishlist">♡</button><img src="${p.image}" alt="${p.name}" loading="lazy"><button class="quick-add" data-id="${p.id}">Quick add</button></div><div class="product-info"><div><h3>${p.name}</h3><p>Premium collection</p></div><span class="price">${money(p.price)}</span></div></article>`).join('')}
