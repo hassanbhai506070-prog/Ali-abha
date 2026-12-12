@@ -1,29 +1,18 @@
-# VERIDIAN — Men's Fashion Store
+# VERIDIAN — Online Storefront
 
-A complete responsive men's fashion storefront for **VERIDIAN**, with English copy and PKR pricing.
+A responsive VERIDIAN storefront inspired by the supplied mobile shop reference, with local product illustrations and PKR pricing.
 
-## Included
+## Storefront features
 
-- Custom V monogram and VERIDIAN wordmark
-- Tailored men's fashion hero artwork
-- Clothing, accessories and watch catalog
-- Search and category filters
-- Quick-add shopping bag
-- Persistent bag and wishlist
-- Account sign-in interface
-- Cart subtotal and checkout placeholder
-- Compact and comfort product grid modes
-- Mobile navigation and responsive layouts
-- Pakistan delivery, returns and checkout messaging
+- Mobile-first orange, coral and purple shop layout with VERIDIAN monogram
+- Search, product categories, sorting, sale and new-arrival collections
+- Product details, clothing/shoe size selection and wishlist
+- Persistent shopping cart with quantity controls and delivery progress
+- Mobile home, categories, wishlist and account navigation
+- Customer account and newsletter preview forms
+- Delivery details and cash-on-delivery demo checkout
+- Responsive desktop product catalog and editorial brand story
 
-## Preview
+Open `index.html` in a browser or enable GitHub Pages from the repository settings.
 
-Open `index.html` directly in a browser, or enable GitHub Pages:
-
-1. Open repository **Settings**
-2. Select **Pages**
-3. Choose **Deploy from a branch**
-4. Select `main` and `/ (root)`
-5. Save
-
-This is a front-end demo. Live inventory and payments require a backend and payment provider.
+This repository is a static front-end. Customer accounts, newsletter subscriptions, inventory, order storage and payment processing require connected backend services; the checkout shown here does not submit a real order or charge a customer.

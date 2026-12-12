@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <defs><linearGradient id="bud" x1="0" x2="1"><stop stop-color="#f9f8f5"/><stop offset=".5" stop-color="#d8d7d4"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+  <path d="M97 129a48 48 0 0 1 96 0v39a26 26 0 0 1-52 0v-24a23 23 0 0 0-23-23h-9a12 12 0 0 0-12 12z" fill="url(#bud)" stroke="#b6b5b4" stroke-width="5"/>
+  <path d="M263 129a48 48 0 0 0-96 0v39a26 26 0 0 0 52 0v-24a23 23 0 0 1 23-23h9a12 12 0 0 1 12 12z" fill="url(#bud)" stroke="#b6b5b4" stroke-width="5"/>
+  <path d="M165 188v74q0 17 15 17t15-17v-74m-22 8h14" fill="none" stroke="#c3c2c0" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="145" cy="145" r="7" fill="#8f8e8e"/><circle cx="215" cy="145" r="7" fill="#8f8e8e"/>
+</svg>

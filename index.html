@@ -2,152 +2,154 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111a33">
-  <meta name="description" content="VERIDIAN - modern men's clothing, accessories and essentials.">
-  <title>VERIDIAN — Modern Menswear</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f06b45">
+  <meta name="description" content="Discover VERIDIAN accessories, bags, watches and everyday essentials.">
+  <title>VERIDIAN — Shop the Collection</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Italiana&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement"><span>Complimentary delivery across Pakistan on orders over PKR 5,000</span></div>
-  <header class="header" id="top">
-    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
-    <a class="brand" href="#top" aria-label="VERIDIAN home">
-      <span class="brand-mark" aria-hidden="true"><b>V</b></span>
-      <span class="brand-name">VERIDIAN</span>
-    </a>
-    <nav class="nav" id="main-nav" aria-label="Main navigation">
-      <a href="#shop" data-category-link="all">New arrivals</a>
-      <a href="#shop" data-category-link="clothing">Clothing</a>
-      <a href="#shop" data-category-link="accessories">Accessories</a>
-      <a href="#shop" data-category-link="watches">Watches</a>
-      <a href="#shop" data-category-link="sale">Sale</a>
-    </nav>
-    <div class="header-actions">
-      <button class="icon-action" id="search-toggle" aria-label="Search" aria-expanded="false">
-        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
-      </button>
-      <button class="icon-action account-action" id="account-open" aria-label="Account">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.7-4 3-6 7-6s6.3 2 7 6"/></svg>
-      </button>
-      <button class="bag-action" id="cart-open" aria-label="Open bag">
-        <svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 13h-13z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
-        <span class="bag-count" id="bag-count">0</span>
+  <header class="store-header" id="home">
+    <div class="topline">
+      <a class="brand" href="#home" aria-label="VERIDIAN home">
+        <span class="brand-symbol" aria-hidden="true"><span>W</span><span>M</span></span>
+        <span class="brand-name">VERIDIAN</span>
+      </a>
+      <p class="brand-motto">Inspired by tradition <span>·</span> Defined by style</p>
+      <button class="account-trigger desktop-account" data-open-panel="account-panel" aria-label="Open account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.7-4 3-6 7-6s6.3 2 7 6"/></svg>
+        <span>Account</span>
       </button>
     </div>
+    <div class="search-row">
+      <form class="search-box" id="search-form" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <input id="search-input" type="search" placeholder="Search products..." aria-label="Search products" autocomplete="off">
+        <button class="search-cart" type="button" data-open-panel="cart-panel" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </form>
+      <button class="account-trigger mobile-account" data-open-panel="account-panel" aria-label="Open account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.7-4 3-6 7-6s6.3 2 7 6"/></svg>
+      </button>
+    </div>
+    <div class="header-note"><span class="note-dot"></span> New season essentials, delivered across Pakistan</div>
   </header>
 
-  <div class="search-panel" id="search-panel">
-    <form id="search-form" role="search">
-      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
-      <input id="search-input" type="search" placeholder="Search clothing, accessories and watches" aria-label="Search products" autocomplete="off">
-      <button type="button" id="search-close" aria-label="Close search">&times;</button>
-    </form>
-  </div>
-
   <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-image" src="assets/veridian-hero.jpeg" alt="VERIDIAN man wearing a navy tailored suit">
-      <div class="hero-overlay"></div>
-      <div class="hero-lockup">
-        <span class="hero-est">ESTD</span>
-        <span class="hero-monogram">V</span>
-        <span class="hero-est">2021</span>
-      </div>
-      <div class="hero-copy">
-        <p>Inspired by tradition</p>
-        <h1 id="hero-title">VERIDIAN</h1>
-        <p>Defined by style</p>
-        <a class="hero-button" href="#shop">Discover the collection</a>
-      </div>
-    </section>
-
-    <section class="campaign-row" aria-label="Featured campaigns">
-      <a class="campaign-card campaign-red" href="#shop" data-category-link="sale">
-        <span>Flash sale</span><strong>Up to 50% off</strong>
+    <section class="campaigns" aria-label="Featured collections">
+      <a class="campaign campaign-sale" href="#products" data-collection="sale">
+        <span class="campaign-kicker">Limited time</span>
+        <strong>Flash sale</strong>
+        <span class="campaign-caption">Up to 50% off</span>
+        <span class="campaign-shape shape-one"></span><span class="campaign-shape shape-two"></span>
+        <span class="campaign-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="campaign-card campaign-blue" href="#shop" data-category-link="all">
-        <span>New season</span><strong>New arrivals</strong>
+      <a class="campaign campaign-new" href="#products" data-collection="new">
+        <span class="campaign-kicker">Just landed</span>
+        <strong>New arrivals</strong>
+        <span class="campaign-caption">Meet your next favourite</span>
+        <span class="campaign-shape shape-one"></span><span class="campaign-shape shape-two"></span>
+        <span class="campaign-arrow" aria-hidden="true">↗</span>
       </a>
     </section>
 
-    <section class="shop" id="shop" aria-labelledby="shop-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">Curated for you</p><h2 id="shop-title">New Arrivals</h2></div>
-        <button class="view-toggle" id="view-toggle" aria-label="Toggle compact product grid">Grid view</button>
+    <section class="catalog" id="products" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <div><p class="eyebrow">Thoughtfully selected</p><h1 id="catalog-title">Discover the collection</h1></div>
+        <label class="sort-control">Sort by
+          <select id="sort-products" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </label>
       </div>
-      <div class="filters" aria-label="Filter products">
-        <button class="filter active" data-category="all">All</button>
-        <button class="filter" data-category="clothing">Clothing</button>
-        <button class="filter" data-category="shirts">Shirts</button>
-        <button class="filter" data-category="accessories">Accessories</button>
-        <button class="filter" data-category="watches">Watches</button>
-        <button class="filter" data-category="sale">Sale</button>
+      <nav class="categories" aria-label="Product categories">
+        <button class="category active" data-category="all"><span class="category-icon">✦</span>All</button>
+        <button class="category" data-category="audio"><span class="category-icon">♫</span>Audio</button>
+        <button class="category" data-category="bags"><span class="category-icon">▱</span>Bags</button>
+        <button class="category" data-category="shoes"><span class="category-icon">⌁</span>Shoes</button>
+        <button class="category" data-category="watches"><span class="category-icon">◷</span>Watches</button>
+        <button class="category" data-category="clothing"><span class="category-icon">◇</span>Clothing</button>
+      </nav>
+      <div class="catalog-meta"><p id="result-count" aria-live="polite"></p><button id="clear-filters" class="clear-filters" hidden>Clear filters</button></div>
+      <div class="product-grid" id="product-grid"></div>
+      <button class="load-more" id="load-more" hidden>Load more products</button>
+      <div class="empty-state" id="empty-state" hidden>
+        <span>⌕</span><h2>No products found</h2><p>Try a different search or category.</p>
+        <button class="outline-button" id="reset-search">View all products</button>
       </div>
-      <p class="result-count" id="result-count" aria-live="polite"></p>
-      <div class="products" id="products"></div>
     </section>
 
-    <section class="editorial" aria-labelledby="editorial-title">
-      <div class="editorial-copy">
-        <p class="eyebrow">The VERIDIAN standard</p>
-        <h2 id="editorial-title">Made for<br>the modern man.</h2>
-        <p>Considered essentials with confident silhouettes, rich textures and details that last beyond the season.</p>
-        <a class="text-link" href="#shop" data-category-link="clothing">Shop menswear <span>→</span></a>
-      </div>
-      <div class="editorial-image">
-        <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=1200&q=85" alt="Modern men's tailored fashion" loading="lazy">
-      </div>
+    <section class="brand-story">
+      <div class="story-image"><img src="assets/veridian-hero.jpeg" alt="VERIDIAN's tailored menswear inspiration" loading="lazy"></div>
+      <div class="story-copy"><p class="eyebrow">The VERIDIAN point of view</p><h2>Inspired by tradition.<br><em>Defined by style.</em></h2><p>Everyday objects, considered details and timeless pieces selected for the way you live now.</p><a href="#products" class="story-link">Explore our selection <span>→</span></a></div>
     </section>
 
-    <section class="services" aria-label="Store services">
-      <div><strong>Secure checkout</strong><p>Protected payment experience</p></div>
-      <div><strong>Nationwide delivery</strong><p>Shipping throughout Pakistan</p></div>
-      <div><strong>7-day returns</strong><p>Simple and convenient exchanges</p></div>
+    <section class="newsletter">
+      <div><p class="eyebrow">A note from VERIDIAN</p><h2>Good things, in your inbox.</h2><p>Be first to hear about new arrivals and private offers.</p></div>
+      <form id="newsletter-form"><label class="visually-hidden" for="newsletter-email">Your email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button type="submit">Join the list <span>→</span></button></form>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="brand brand-light" href="#top"><span class="brand-mark"><b>V</b></span><span class="brand-name">VERIDIAN</span></a>
-        <p>Modern menswear, designed around confidence and purpose.</p>
-      </div>
-      <div><h3>Shop</h3><a href="#shop" data-category-link="clothing">Clothing</a><a href="#shop" data-category-link="accessories">Accessories</a><a href="#shop" data-category-link="watches">Watches</a><a href="#shop" data-category-link="sale">Sale</a></div>
-      <div><h3>Help</h3><a href="mailto:hello@veridian.pk">Contact</a><a href="#shop">Delivery</a><a href="#shop">Returns</a><a href="#shop">Size guide</a></div>
-      <div><h3>Follow</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-symbol"><span>W</span><span>M</span></span><span class="brand-name">VERIDIAN</span></a><p>Inspired by tradition. Defined by style.</p><span class="footer-country">Pakistan · PKR</span></div>
+      <div><h2>Explore</h2><a href="#products" data-footer-category="all">All products</a><a href="#products" data-footer-category="clothing">Clothing</a><a href="#products" data-footer-category="bags">Bags</a><a href="#products" data-footer-category="watches">Watches</a></div>
+      <div><h2>Customer care</h2><a href="#delivery">Delivery information</a><a href="#returns">Returns & exchanges</a><a href="mailto:hello@veridian.pk">Contact us</a><a href="#faq">FAQs</a></div>
+      <div><h2>Follow along</h2><a href="#instagram">Instagram ↗</a><a href="#facebook">Facebook ↗</a><a href="#tiktok">TikTok ↗</a></div>
     </div>
-    <div class="footer-bottom"><span>&copy; <span id="year"></span> VERIDIAN</span><span>PKR / English / Pakistan</span></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> VERIDIAN. All rights reserved.</span><span>Secure shopping · Nationwide delivery · Easy returns</span></div>
   </footer>
 
-  <div class="overlay" id="overlay"></div>
-  <aside class="side-panel cart" id="cart" aria-labelledby="cart-title" aria-hidden="true">
-    <div class="panel-header"><h2 id="cart-title">Your Bag</h2><button id="cart-close" aria-label="Close bag">&times;</button></div>
-    <div class="panel-body" id="cart-items"></div>
-    <div class="panel-footer"><div class="cart-total"><span>Subtotal</span><strong id="subtotal">PKR 0</strong></div><button class="primary-button" id="checkout">Proceed to checkout</button></div>
-  </aside>
+  <nav class="mobile-tabs" aria-label="Quick navigation">
+    <a class="tab active" href="#home" data-tab="home"><span class="tab-icon"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg></span><span>Home</span></a>
+    <button class="tab" data-tab="categories" id="categories-tab"><span class="tab-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/><circle cx="8" cy="5" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="10" cy="19" r="2"/></svg></span><span>Categories</span></button>
+    <button class="tab" data-tab="wishlist" data-open-panel="wishlist-panel"><span class="tab-icon"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/></svg></span><span>Wishlist</span><span class="tab-badge" id="wishlist-count">0</span></button>
+    <button class="tab" data-tab="account" data-open-panel="account-panel"><span class="tab-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.7-4.1 3.4-6.2 8-6.2s7.3 2.1 8 6.2"/></svg></span><span>Account</span></button>
+  </nav>
 
-  <aside class="side-panel account-panel" id="account-panel" aria-labelledby="account-title" aria-hidden="true">
-    <div class="panel-header"><h2 id="account-title">My Account</h2><button id="account-close" aria-label="Close account">&times;</button></div>
-    <div class="account-content">
-      <p>Sign in to track orders and save your wishlist.</p>
-      <form id="account-form">
-        <label>Email address<input type="email" required placeholder="you@example.com"></label>
-        <label>Password<input type="password" required minlength="6" placeholder="Minimum 6 characters"></label>
-        <button class="primary-button" type="submit">Sign in</button>
-      </form>
-      <button class="text-button" id="wishlist-open">View wishlist (<span id="wishlist-count">0</span>)</button>
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="cart-panel" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="drawer-heading"><div><p class="eyebrow">VERIDIAN</p><h2 id="cart-title">Your cart <span id="drawer-cart-count"></span></h2></div><button class="drawer-close" aria-label="Close cart">&times;</button></div>
+    <div class="drawer-content" id="cart-items"></div>
+    <div class="drawer-bottom" id="cart-bottom"></div>
+  </aside>
+  <aside class="drawer" id="wishlist-panel" aria-labelledby="wishlist-title" aria-hidden="true">
+    <div class="drawer-heading"><div><p class="eyebrow">Saved for later</p><h2 id="wishlist-title">Your wishlist</h2></div><button class="drawer-close" aria-label="Close wishlist">&times;</button></div>
+    <div class="drawer-content" id="wishlist-items"></div>
+  </aside>
+  <aside class="drawer" id="account-panel" aria-labelledby="account-title" aria-hidden="true">
+    <div class="drawer-heading"><div><p class="eyebrow">Welcome to VERIDIAN</p><h2 id="account-title">Your account</h2></div><button class="drawer-close" aria-label="Close account">&times;</button></div>
+    <div class="drawer-content account-content">
+      <p class="account-intro">Sign in to keep track of your orders and favourites.</p>
+      <form id="account-form"><label>Email address<input name="email" type="email" placeholder="you@example.com" required></label><label>Password<input name="password" type="password" minlength="6" placeholder="At least 6 characters" required></label><button class="gradient-button" type="submit">Sign in</button></form>
+      <p class="demo-note">Account sign-in is a preview; connect an authentication service to enable customer accounts.</p>
     </div>
   </aside>
-
-  <aside class="side-panel wishlist-panel" id="wishlist-panel" aria-labelledby="wishlist-title" aria-hidden="true">
-    <div class="panel-header"><h2 id="wishlist-title">Wishlist</h2><button id="wishlist-close" aria-label="Close wishlist">&times;</button></div>
-    <div class="panel-body" id="wishlist-items"></div>
-  </aside>
-
+  <section class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name" aria-hidden="true">
+    <button class="modal-close" aria-label="Close product details">&times;</button><div id="product-details"></div>
+  </section>
+  <section class="modal checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" aria-hidden="true">
+    <button class="modal-close" aria-label="Close checkout">&times;</button>
+    <div class="checkout-content"><p class="eyebrow">Almost yours</p><h2 id="checkout-title">Delivery details</h2><p class="demo-note">Demo checkout only — no payment will be charged.</p>
+      <form id="checkout-form">
+        <label>Full name<input name="name" autocomplete="name" required></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+        <label>Delivery address<textarea name="address" rows="3" autocomplete="street-address" required></textarea></label>
+        <label>City<input name="city" autocomplete="address-level2" required></label>
+        <fieldset><legend>Payment method</legend><label class="radio-label"><input type="radio" name="payment" value="cod" checked> Cash on delivery</label><label class="radio-label disabled-option"><input type="radio" name="payment" value="online" disabled> Online payment (coming soon)</label></fieldset>
+        <button class="gradient-button" type="submit">Place demo order · <span id="checkout-total"></span></button>
+      </form>
+    </div>
+  </section>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
