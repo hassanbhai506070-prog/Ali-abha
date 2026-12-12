@@ -1,16 +1,18 @@
-# ROYALZI — Men's Clothing & Shoes
+# VERIDIAN — Men's Fashion Store
 
-A complete responsive men's fashion storefront for **ROYALZI**, with English copy and PKR pricing.
+A complete responsive men's fashion storefront for **VERIDIAN**, with English copy and PKR pricing.
 
 ## Included
 
-- Custom RZ circular logo and ROYALZI wordmark
-- No visible human model photography in the page hero
-- Men's clothing and footwear catalog
+- Custom V monogram and VERIDIAN wordmark
+- Tailored men's fashion hero artwork
+- Clothing, accessories and watch catalog
 - Search and category filters
 - Quick-add shopping bag
+- Persistent bag and wishlist
+- Account sign-in interface
 - Cart subtotal and checkout placeholder
-- Product-only and store imagery
+- Compact and comfort product grid modes
 - Mobile navigation and responsive layouts
 - Pakistan delivery, returns and checkout messaging
 
